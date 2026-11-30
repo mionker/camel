@@ -810,7 +810,7 @@
   "groupId" : "org.apache.camel",
   "artifactId" : "camel-test-infra-fhir",
   "version" : "4.24.0-SNAPSHOT",
-  "serviceVersion" : "v8.12.0-2",
+  "serviceVersion" : "v9.0.0-1",
   "uiSupported" : false
 }, {
   "service" : "org.apache.camel.test.infra.pinecone.services.PineconeInfraService",
